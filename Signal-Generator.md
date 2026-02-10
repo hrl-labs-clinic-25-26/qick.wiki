@@ -1,0 +1,1 @@
+QICK contains different types of signal generators, however, as a starting point for QICKEmu, we only focused on  [axi_signal_gen_v6](https://github.com/openquantumhardware/qick/tree/main/firmware/ip/axis_signal_gen_v6) because of its general purpose design, features, and use as part of spinQICK. Here’s an overview block diagram of axi_signal_gen_v6: 
